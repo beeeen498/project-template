@@ -17,7 +17,7 @@ jobs:
       # JavaScript / TypeScript projects (skipped when there's no package.json)
       # pnpm version comes from "packageManager" in package.json (create-next-app
       # sets it). Don't also set it here: pnpm/action-setup v6 fails on two sources.
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
         if: hashFiles('package.json') != ''
 
       - uses: actions/setup-node@v7
